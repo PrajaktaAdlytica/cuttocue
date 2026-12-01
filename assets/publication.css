@@ -1,0 +1,13 @@
+.funding-note {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .25em .8em;
+  width: fit-content; max-width: 100%; margin: .65rem 0 1rem;
+  padding: .38rem .7rem; border-inline-start: 2px solid #aa784a;
+  background: #fffcf7f0; color: #302e3c; text-decoration: none;
+  font: 550 .82rem/1.4 "Instrument Sans", system-ui, sans-serif;
+}
+.funding-note time {font-variant-numeric: tabular-nums; color: #594939}
+a.funding-note:hover span, a.funding-note:focus-visible span {text-decoration: underline}
+.office-address {font-style: normal; font-size: .92rem; line-height: 1.55; margin: .85rem 0}
+.press-head h1 {max-width: 17ch}
+.press-copy p {max-width: 64ch; margin-block: 1.3em; line-height: 1.65}
+@media(max-width:600px){.heroText .funding-note {margin: .4rem 0; font-size:.75rem}}
