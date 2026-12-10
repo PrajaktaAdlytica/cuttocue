@@ -1,0 +1,46 @@
+.portfolio-team.site{background:var(--paper);color:var(--ink);font-family:var(--ui,system-ui),sans-serif;border:1px solid var(--stroke);box-shadow:0 16px 45px #162a1d12}
+.portfolio-team .team-layout{padding:clamp(24px,5vw,66px) clamp(14px,5vw,68px) clamp(22px,3vw,43px)}
+.portfolio-team .intro h2{margin:0;font:var(--title-weight,650) clamp(33px,5.7vw,78px)/.97 var(--display,var(--ui,system-ui));letter-spacing:-.055em;text-wrap:balance}
+.portfolio-team .intro p{max-width:45ch;line-height:1.55;margin:13px 0 0;color:var(--sub);font-size:clamp(14px,1.5vw,17px)}
+.portfolio-team .profiles{margin-top:clamp(23px,4vw,47px)}
+.portfolio-team .profile{position:relative;min-width:0;text-decoration:none;scroll-margin:20px}
+.portfolio-team .profile h3{margin:0;font-size:clamp(17px,2.4vw,30px);letter-spacing:-.047em;line-height:1.06;text-wrap:balance}
+.portfolio-team .role,.portfolio-team .bio{margin:5px 0 0;font-size:13px;line-height:1.45}
+.portfolio-team .bio{margin-top:12px;color:var(--sub);max-width:42ch}
+.portfolio-team .section-actions{display:flex;justify-content:flex-end;margin-top:28px;padding:12px 0 0;border-top:1px solid var(--stroke);font-size:13px}
+.portfolio-team .section-actions a{text-underline-offset:4px}
+.portfolio-team :where(a,.portfolio-team button):focus-visible,.portfolio-team .profile:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.portfolio-team .photo{display:block;position:relative;container-type:size;overflow:hidden;background:#4f5d50}
+.portfolio-team .photo-crop{position:absolute;display:block;overflow:hidden;width:max(100cqw,calc(100cqh * var(--ratio)));aspect-ratio:var(--ratio);left:50%;top:calc((100cqh - max(100cqh,calc(100cqw / var(--ratio))))*var(--anchor,.15));transform:translateX(-50%)}
+.portfolio-team .photo-sheet{display:block;position:absolute;width:var(--sheet-w);height:var(--sheet-h);transform:translate(var(--x),var(--y));background:var(--sheet-image) 0 0/100% 100%}
+.portfolio-team .pointer{font-size:16px;line-height:1}
+.portfolio-team.cut{--paper:#f3f4ec;--ink:#15221c;--sub:#46594d;--stroke:#bfcabd;--ui:Instrument}
+.portfolio-team.cut .mast{background:#14231b;color:#eff6e9}
+.portfolio-team.cut .team-layout{background:repeating-linear-gradient(90deg,transparent 0 79px,#526b5a10 79px 80px),#f3f4ec}
+.portfolio-team.cut .intro{display:grid;grid-template-columns:1.6fr 1fr;align-items:end;gap:15px}
+.portfolio-team.cut .intro h2{max-width:13ch}
+.portfolio-team.cut .intro p{max-width:30ch}
+.portfolio-team.cut .profiles{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.13fr;gap:5px;border-top:3px solid #24392b;border-bottom:3px solid #24392b}
+.portfolio-team.cut .profile{background:#e6ecde;transition:background .18s;padding:8px}
+.portfolio-team.cut .photo{height:clamp(108px,16vw,200px)}
+.portfolio-team.cut .profile-copy{padding:12px 12px 15px 5px}
+.portfolio-team.cut .pointer{position:absolute;right:12px;bottom:13px}
+.portfolio-team.cut .profile:hover,.portfolio-team.cut .profile:focus-visible{background:#d4f882}
+.portfolio-team.cut .team .profiles{grid-template-columns:1fr 1fr;gap:1px;background:var(--stroke);border-bottom:0}
+.portfolio-team.cut .team .profile{display:grid;grid-template-columns:1.23fr 1fr;align-items:center;gap:0;padding:0}
+.portfolio-team.cut .team .profile-copy{padding:clamp(12px,2vw,27px)}
+.portfolio-team.cut .team .photo{height:100%;min-height:180px}
+@media(max-width:760px){
+.portfolio-team.cut .intro{grid-template-columns:1fr}
+.portfolio-team.cut .home .profiles{grid-template-columns:1fr 1fr}
+.portfolio-team.cut .home .photo{height:clamp(100px,30vw,190px)}
+.portfolio-team.cut .team .profiles{grid-template-columns:1fr}
+.portfolio-team.cut .team .photo,.portfolio-team .fixture .team .photo{min-height:142px}
+}
+@media(prefers-reduced-motion:reduce){.portfolio-team *,.portfolio-team *::after{transition:none!important}}
+.portfolio-team{--img-cut:url("./team-portraits.v1.webp");margin-inline:auto;width:100%}
+ .portfolio-team .team-layout {max-width:1440px; margin-inline:auto; width:100%;}
+ .portfolio-team .profile:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+ .portfolio-team img,.portfolio-team .photo {max-width:100%}
+
+.portfolio-team .intro h1{margin:0;font:var(--title-weight,650) clamp(33px,5.7vw,78px)/.97 var(--display,var(--ui,system-ui));letter-spacing:-.055em;text-wrap:balance}
